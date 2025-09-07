@@ -18,9 +18,11 @@ Files used:
 - `category_tree.csv`
 
 ## Notebooks (to be added next)
+```
 notebooks/
-├─ 00_uc_setup.sql # UC catalog/schemas/volume creation + verify
+├─ 00_uc_setup.sql          # UC catalog/schemas/volume creation + verify
 ├─ 01_bronze_from_source.py # Read from UC Volume → Bronze (per-entity)
-├─ 02_silver_model.sql # Conformed dims + clean fact (sessionization/SCD2 later)
-├─ 03_gold_views.sql # BI marts as views (funnel, merch, RFM, cohorts)
-└─ 04_quality_gates.sql # Counts, domains, RI probes, parity checks
+├─ 02_silver_model.sql      # Conformed dims + clean fact (sessionization/SCD2 later)
+├─ 03_gold_views.sql        # BI marts as views (funnel, merch, RFM, cohorts)
+└─ 04_quality_gates.sql     # Counts, domains, RI probes, parity checks
+
